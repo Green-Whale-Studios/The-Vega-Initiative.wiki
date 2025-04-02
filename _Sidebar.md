@@ -1,0 +1,1 @@
+If you have any changes you would like to suggest to this wiki, please send them [https://github.com/Green-Whale-Studios/The-Vega-Initiative/discussions/71](on our discussions page.)
