@@ -1,4 +1,9 @@
-# How to run The Vega Initiative locally:
+# Running the game
+
+## Online
+1. Navigate to [https://green-whale-studios.github.io/The-Vega-Initiative/](our Github Pages site).
+
+## Locally
 
 1. Clone this repo:
 ~~~
@@ -9,3 +14,6 @@
     python -m pip install -r requirements.txt
     python -m pygbag main.py
 ~~~
+
+# Playing the game
+*we need a game first*
