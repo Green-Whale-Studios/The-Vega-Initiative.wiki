@@ -19,6 +19,8 @@ You are colonising a dusty planet in the Vega star system.
 * Basic Mine - a [mine]
 * Advanced Mine - a [mine]
 * Robot Mine - a [mine]
+* Factory - a [factory]
+* Advanced Factory - a [factory] that produces rarer materials
 * Oil Well - a [mine] that can only produce Oil
 * Oil Refinery - a [factory] that converts Oil to Gasoline
 ### Entertainment
@@ -124,7 +126,7 @@ Must be converted from Primary Materials in a [factory].
 
 ### Circuit Board
 **Rarity:** Epic
-**Requires:** Nothing
+**Requires:** Advanced Factory
 
 **Producing:**
 * Silicon + Copper -> Circuit Board
